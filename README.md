@@ -29,7 +29,7 @@ print(Intervals)
 ```
 Finally, the notebook isolated and displays the unique graph in the dataset that exhibits $3$ distinct extinction intervals.
 
-## Theorem 2.9
+## Theorem 3.1
 
 This notebook computes the extinction times for flag graphs under the parameter constraints 
 
